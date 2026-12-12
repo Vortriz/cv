@@ -35,7 +35,7 @@
     )[
         - #inline-list(
                 [*Guide:* #link("https://sites.iiserpune.ac.in/~santh/")[Prof. Santhanam]],
-                [*Code:* #link("https://github.com/Vortriz/thesis")[github.com/Vortriz/thesis]],
+                [*Code:* #link("https://github.com/Vortriz/QGML")[github.com/Vortriz/QGML]],
             )
         - Created a new quantum state generation model that requires fewer resources and has significantly faster convergence compared to existing models, such as #link("https://link.aps.org/doi/10.1103/PhysRevLett.132.100602")[QuDDPM].
         - Applied it to various tasks, such as learning many-body phases, states distributed over nontrivial topology, localized states of Quantum Kicked Rotor etc.
